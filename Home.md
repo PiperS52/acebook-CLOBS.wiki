@@ -18,7 +18,7 @@ New branches will be created on group approval.
 
 ### Planning Numberwang
 
-![nw](https://static.wikia.nocookie.net/thatmitchellandwebb/images/4/44/The_Quiz_Broadcast_S04E06/revision/latest/scale-to-width-down/310?cb=20200331052143)
+![numberwang](https://i.pinimg.com/originals/ae/df/5a/aedf5a4c80c4c985e6c6614c8ad1b15e.jpg)
 
 At the start of the session we will assign a story number to each story to determine how long this will take.
 
