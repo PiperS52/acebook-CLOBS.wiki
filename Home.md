@@ -18,7 +18,7 @@ New branches will be created on group approval.
 
 ### Planning Numberwang
 
-<div class="tenor-gif-embed" data-postid="7985932" data-share-method="host" data-width="100%" data-aspect-ratio="1.7913669064748199"><a href="https://tenor.com/view/numberwang-thatsnumberwang-thatmitchellandwebblook-gif-7985932">Numberwang Thatsnumberwang GIF</a> from <a href="https://tenor.com/search/numberwang-gifs">Numberwang GIFs</a></div><script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+![nw](https://static.wikia.nocookie.net/thatmitchellandwebb/images/4/44/The_Quiz_Broadcast_S04E06/revision/latest/scale-to-width-down/310?cb=20200331052143)
 
 At the start of the session we will assign a story number to each story to determine how long this will take.
 
