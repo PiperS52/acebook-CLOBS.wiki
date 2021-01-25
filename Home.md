@@ -16,7 +16,7 @@ This Wiki will be used to document our project form the outset detailing challen
 Pairs will be either groups of 2 & 3 or 2, 2, and 1 (depending on task).  
 New branches will be created on group approval.
 
-### Planning Numberwang
+### Planning Numberwang - a playful adaptation on planning poker
 
 ![numberwang](https://i.pinimg.com/originals/ae/df/5a/aedf5a4c80c4c985e6c6614c8ad1b15e.jpg)
 
