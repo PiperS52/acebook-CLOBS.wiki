@@ -20,7 +20,8 @@ New branches will be created on group approval.
 
 ![numberwang](https://i.pinimg.com/originals/ae/df/5a/aedf5a4c80c4c985e6c6614c8ad1b15e.jpg)
 
-At the start of the session we will assign a story number to each story to determine how long this will take.
+At the start of the session we will assign a story number to each story to determine how long this will take.  
+This will allow the cards that we choose to be reasonable.
 
 
 # WEEKENDS MANDATORY 06:00 - 22:00
