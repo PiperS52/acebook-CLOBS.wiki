@@ -2,6 +2,10 @@
 
 ***
 
+Heroku deployment: [click here](https://salty-plains-87693.herokuapp.com/)
+
+***
+
 This Wiki will be used to document our project form the outset detailing challenges and issues we faced along the way and how we overcame them.  
 
 ### Group Schedule
