@@ -30,7 +30,7 @@ This will allow the cards that we choose to be reasonable.
 
 
 # WEEKENDS MANDATORY 06:00 - 22:00
-
+# Week 1 Blog
 ### Wednesday
 
 Started the day with a client meeting. We demonstrated the project at its current stage, and explained our plan for our first attempt at a sprint. We walked the client through our current block, and were still able to showcase our sign up and log in features. We were able to gain a better understanding of our client's preferences in regard to styling, and made a note for future reference.
